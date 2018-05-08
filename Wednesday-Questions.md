@@ -6,5 +6,5 @@
 
 My goal with this work was to expand my physical body of work and communicate through handmade construction rather than digital visuals. Additionally, I wanted to create a self contained piece that did not need to be connected to a computer or outlet, and that could potentially fit the typical art space and gallery financial system. 
 
-![](https://raw.githubusercontent.com/hadams30/PC_Holly/master/Wednesday%20Questions/IMG_0598.JPG)
+![](https://raw.githubusercontent.com/hadams30/PC_Holly/master/Wednesday%20Questions/IMG_0611.JPG)
 
