@@ -2,7 +2,7 @@
 
 [REPOSITORY](https://github.com/hadams30/PC_Holly/tree/master/Wednesday%20Questions)
 
-[VIDEO](https://youtu.be/wpz1pfqC8aY)
+[VIDEO](https://youtu.be/4nHHd97hkmA)
 
 My goal with this work was to expand my physical body of work and communicate through handmade construction rather than digital visuals. Additionally, I wanted to create a self contained piece that did not need to be connected to a computer or outlet, and that could potentially fit the typical art space and gallery financial system. 
 
